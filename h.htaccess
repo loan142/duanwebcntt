@@ -1,0 +1,10 @@
+# Cho phép truy cập tất cả file tĩnh
+<FilesMatch "\.(js|css|png|jpg|jpeg|gif|svg|ico)$">
+    Require all granted
+</FilesMatch>
+
+# Bật theo dõi liên kết
+Options +FollowSymLinks
+
+# Cho phép .htaccess ghi đè cấu hình Apache
+AllowOverride All
