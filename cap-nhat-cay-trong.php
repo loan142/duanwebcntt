@@ -17,6 +17,9 @@ $stmt->bind_param("sss", $tenC, $cachSuDung, $maC);
 
 echo $stmt->execute() ? json_encode(["message" => "Cập nhật thành công"])
                       : json_encode(["error" => $stmt->error]);
+// Log kiểm tra dữ liệu nhận được
+error_log("Dữ liệu PUT: " . print_r($_PUT, true));
+
 
 $stmt->close();
 $conn->close();
