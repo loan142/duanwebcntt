@@ -18,6 +18,9 @@ $data = $result->fetch_assoc();
 
 echo json_encode($data ?: ["error" => "Không tìm thấy"]);
 
+// Log kiểm tra dữ liệu nhận được
+error_log("Dữ liệu PUT: " . print_r($_PUT, true));
+
 $stmt->close();
 $conn->close();
 ?>
